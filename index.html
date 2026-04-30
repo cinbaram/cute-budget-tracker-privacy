@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy – Cute Budget Tracker</title>
+  <meta name="description" content="Privacy Policy for Cute Budget Tracker iOS app. Learn how your data is used and protected." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg: #0f0f13;
+      --surface: #1a1a24;
+      --border: #2a2a3a;
+      --accent: #7c6aff;
+      --accent-light: #a594ff;
+      --text: #e8e8f0;
+      --muted: #888899;
+      --green: #4ade80;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* Hero */
+    .hero {
+      background: linear-gradient(135deg, #1a1230 0%, #0f0f1a 50%, #12182a 100%);
+      padding: 80px 24px 60px;
+      text-align: center;
+      border-bottom: 1px solid var(--border);
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -80px; left: 50%;
+      transform: translateX(-50%);
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(124,106,255,0.15) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .app-icon {
+      width: 88px; height: 88px;
+      background: linear-gradient(135deg, #7c6aff, #a594ff);
+      border-radius: 22px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 42px;
+      margin: 0 auto 24px;
+      box-shadow: 0 20px 60px rgba(124,106,255,0.35);
+    }
+    .hero h1 {
+      font-size: clamp(28px, 5vw, 42px);
+      font-weight: 700;
+      letter-spacing: -0.5px;
+      margin-bottom: 12px;
+      background: linear-gradient(135deg, #fff 30%, var(--accent-light));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      font-weight: 400;
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(74, 222, 128, 0.12);
+      border: 1px solid rgba(74, 222, 128, 0.3);
+      color: var(--green);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 100px;
+      margin-top: 20px;
+      letter-spacing: 0.3px;
+    }
+    .badge::before { content: '🔒'; }
+
+    /* Container */
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 60px 24px 100px;
+    }
+
+    /* Section */
+    .section {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 36px 40px;
+      margin-bottom: 20px;
+      transition: border-color 0.2s;
+    }
+    .section:hover { border-color: rgba(124,106,255,0.3); }
+
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+    .section-icon {
+      width: 42px; height: 42px;
+      background: linear-gradient(135deg, rgba(124,106,255,0.2), rgba(124,106,255,0.05));
+      border: 1px solid rgba(124,106,255,0.25);
+      border-radius: 10px;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+    }
+    .section h2 {
+      font-size: 18px;
+      font-weight: 600;
+      color: #fff;
+      letter-spacing: -0.2px;
+    }
+
+    p { color: #b0b0c8; font-size: 15px; margin-bottom: 12px; }
+    p:last-child { margin-bottom: 0; }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    ul li {
+      color: #b0b0c8;
+      font-size: 15px;
+      padding: 8px 0;
+      padding-left: 24px;
+      position: relative;
+      border-bottom: 1px solid rgba(255,255,255,0.04);
+    }
+    ul li:last-child { border-bottom: none; }
+    ul li::before {
+      content: '✓';
+      position: absolute;
+      left: 0;
+      color: var(--green);
+      font-weight: 700;
+      font-size: 13px;
+    }
+
+    /* Highlight box */
+    .highlight {
+      background: linear-gradient(135deg, rgba(74,222,128,0.08), rgba(74,222,128,0.03));
+      border: 1px solid rgba(74,222,128,0.2);
+      border-radius: 12px;
+      padding: 20px 24px;
+      margin-top: 16px;
+    }
+    .highlight p {
+      color: rgba(74,222,128,0.9);
+      font-size: 14px;
+      font-weight: 500;
+      margin: 0;
+    }
+    .highlight p::before { content: '🛡️ '; }
+
+    /* Contact */
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--accent-light);
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 15px;
+      padding: 10px 20px;
+      background: rgba(124,106,255,0.1);
+      border: 1px solid rgba(124,106,255,0.25);
+      border-radius: 10px;
+      margin-top: 16px;
+      transition: all 0.2s;
+    }
+    .contact-link:hover {
+      background: rgba(124,106,255,0.2);
+      border-color: rgba(124,106,255,0.5);
+      transform: translateY(-1px);
+    }
+
+    /* Updated */
+    .updated {
+      text-align: center;
+      color: var(--muted);
+      font-size: 13px;
+      margin-top: 48px;
+      padding-top: 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 600px) {
+      .section { padding: 24px 20px; }
+      .hero { padding: 60px 20px 48px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="app-icon">🛍️</div>
+    <h1>Privacy Policy</h1>
+    <p class="subtitle">Cute Budget Tracker</p>
+    <div class="badge">Your data never leaves your device</div>
+  </div>
+
+  <div class="container">
+
+    <!-- Overview -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-icon">👋</div>
+        <h2>Overview</h2>
+      </div>
+      <p>
+        Cute Budget Tracker ("the App") is a personal shopping budget management tool
+        that helps you track prices while shopping. This Privacy Policy explains what
+        information the App uses and how it is handled.
+      </p>
+      <p>
+        We are committed to your privacy. The App is designed to work entirely on your
+        device — no accounts, no servers, no tracking.
+      </p>
+    </div>
+
+    <!-- Data We Collect -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-icon">📊</div>
+        <h2>Information We Collect</h2>
+      </div>
+      <p>The App accesses the following on your device:</p>
+      <ul>
+        <li><strong>Camera</strong> — Used to photograph price tags and product labels while shopping. Photos are processed locally on your device only.</li>
+        <li><strong>Photo Library</strong> — Only accessed if you choose to save or import images from your library.</li>
+        <li><strong>Budget Data</strong> — Shopping lists, price entries, and budget totals you create within the App.</li>
+      </ul>
+      <div class="highlight">
+        <p>All data is stored exclusively on your device and is never transmitted to any external server or third party.</p>
+      </div>
+    </div>
+
+    <!-- What We Don't Collect -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-icon">🚫</div>
+        <h2>What We Do NOT Collect</h2>
+      </div>
+      <ul>
+        <li>Personal identification information (name, email, phone number)</li>
+        <li>Location data or GPS tracking</li>
+        <li>Usage analytics or behavioral tracking</li>
+        <li>Crash reports sent to third-party services</li>
+        <li>Advertising identifiers</li>
+        <li>Any data from your contacts or other apps</li>
+      </ul>
+    </div>
+
+    <!-- Data Storage -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-icon">💾</div>
+        <h2>Data Storage &amp; Security</h2>
+      </div>
+      <p>
+        All information you enter into the App — including budget entries, price data,
+        and captured images — is stored locally on your iPhone using Apple's built-in
+        storage frameworks.
+      </p>
+      <p>
+        Your data is protected by your device's built-in security features, including
+        passcode and Face ID/Touch ID if enabled.
+      </p>
+      <p>
+        Deleting the App from your device will permanently remove all associated data.
+      </p>
+    </div>
+
+    <!-- Third Party -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-icon">🔗</div>
+        <h2>Third-Party Services</h2>
+      </div>
+      <p>
+        Cute Budget Tracker does <strong>not</strong> integrate any third-party SDKs,
+        analytics tools, advertising networks, or external APIs.
+      </p>
+      <p>
+        The App does not contain any in-app advertisements and does not share your
+        data with any third parties under any circumstances.
+      </p>
+    </div>
+
+    <!-- Children -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-icon">👶</div>
+        <h2>Children's Privacy</h2>
+      </div>
+      <p>
+        The App does not knowingly collect any information from children under the
+        age of 13. Since no personal data is collected at all, the App is safe for
+        all age groups.
+      </p>
+    </div>
+
+    <!-- Changes -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-icon">📝</div>
+        <h2>Changes to This Policy</h2>
+      </div>
+      <p>
+        We may update this Privacy Policy from time to time. Any changes will be
+        reflected on this page with an updated date. We encourage you to review
+        this page periodically.
+      </p>
+      <p>
+        Continued use of the App after any changes constitutes acceptance of the
+        updated Privacy Policy.
+      </p>
+    </div>
+
+    <!-- Contact -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-icon">✉️</div>
+        <h2>Contact Us</h2>
+      </div>
+      <p>
+        If you have any questions or concerns about this Privacy Policy or the App,
+        please contact us at:
+      </p>
+      <a class="contact-link" href="mailto:cinbaram@gmail.com">
+        📧 cinbaram@gmail.com
+      </a>
+    </div>
+
+    <div class="updated">
+      <p>Last updated: April 30, 2026</p>
+      <p style="margin-top: 6px;">© 2026 Cute Budget Tracker. All rights reserved.</p>
+    </div>
+
+  </div>
+
+</body>
+</html>
